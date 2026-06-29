@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mrkt.API/Mrkt.API.csproj" />
+    <Project Path="src/Mrkt.Application/Mrkt.Application.csproj" />
+    <Project Path="src/Mrkt.Contracts/Mrkt.Contracts.csproj" />
+    <Project Path="src/Mrkt.Domain/Mrkt.Domain.csproj" />
+    <Project Path="src/Mrkt.Infrastructure/Mrkt.Infrastructure.csproj" />
+  </Folder>
+</Solution>
